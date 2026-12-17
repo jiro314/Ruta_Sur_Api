@@ -1,0 +1,1228 @@
+{
+  "info": {
+    "_postman_id": "a54aa396-4bd9-43ab-b041-5c8611602ba2",
+    "name": "RutaSur Fleet & Service API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51364253",
+    "_collection_link": "https://go.postman.co/collection/51364253-a54aa396-4bd9-43ab-b041-5c8611602ba2?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "POST cliente 1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"rut\": \"12345678-5\",\n    \"nombre\": \"Carlos Muñoz\",\n    \"correo\": \"carlos.munoz@example.com\",\n    \"telefono\": \"+56911112222\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/clientes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "clientes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST cliente 2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"rut\": \"18765432-1\",\n    \"nombre\": \"Ana Soto\",\n    \"correo\": \"ana.soto@example.com\",\n    \"telefono\": \"+56933334444\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/clientes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "clientes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST cliente 3",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"rut\": \"15432987-K\",\n    \"nombre\": \"Transportes del Maule SpA\",\n    \"correo\": \"contacto@transportesmaule.cl\",\n    \"telefono\": \"+56955556666\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/clientes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "clientes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST categoria 1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nombre\": \"Mantención Preventiva\",\n    \"descripcion\": \"Cambio de aceite, filtros y revisión general.\",\n    \"activo\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST categoria 2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nombre\": \"Frenos y Suspensión\",\n    \"descripcion\": \"Revisión y reemplazo de pastillas, discos y amortiguadores.\",\n    \"activo\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST categoria 3",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nombre\": \"Desabolladura Antigua\",\n    \"descripcion\": \"Servicio descontinuado temporalmente.\",\n    \"activo\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST vehiculo 1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"patente\": \"ABCD12\",\n    \"marca\": \"BMW\",\n    \"modelo\": \"e36\",\n    \"anio\": 1990,\n    \"propietario\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/vehiculos/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "vehiculos",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST vehiculo 2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"patente\": \"EFGH34\",\n    \"marca\": \"Hyundai\",\n    \"modelo\": \"Tucson\",\n    \"anio\": 2020,\n    \"propietario\": 2\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/vehiculos/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "vehiculos",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST vehiculo 3",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"patente\": \"IJKL56\",\n    \"marca\": \"Ford\",\n    \"modelo\": \"Transit\",\n    \"anio\": 2024,\n    \"propietario\": 3\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/vehiculos/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "vehiculos",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST vehiculo 4",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"patente\": \"MNOP78\",\n    \"marca\": \"Chevrolet\",\n    \"modelo\": \"N400\",\n    \"anio\": 2021,\n    \"propietario\": 3\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/vehiculos/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "vehiculos",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST orden 1",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"folio\": \"OT-001\",\n    \"vehiculo\": 1,\n    \"categoria\": 1,\n    \"estado\": \"INGRESADA\",\n    \"diagnostico\": \"Cliente reporta ruido leve al encender en frío.\",\n    \"costo_total\": 45000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST orden 2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"folio\": \"OT-002\",\n    \"vehiculo\": 2,\n    \"categoria\": 2,\n    \"estado\": \"INGRESADA\",\n    \"diagnostico\": \"Vibración al frenar sobre 80 km/h en carretera.\",\n    \"costo_total\": 60000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST orden 3",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"folio\": \"OT-003\",\n    \"vehiculo\": 3,\n    \"categoria\": 1,\n    \"estado\": \"EN_REPARACION\",\n    \"diagnostico\": \"En proceso de cambio de aceite y filtros de aire.\",\n    \"costo_total\": 120000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST orden 4",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"folio\": \"OT-004\",\n    \"vehiculo\": 4,\n    \"categoria\": 2,\n    \"estado\": \"EN_REPARACION\",\n    \"diagnostico\": \"Desarmando eje delantero para cambiar pastillas.\",\n    \"costo_total\": 95000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST orden 5",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"folio\": \"OT-005\",\n    \"vehiculo\": 1,\n    \"categoria\": 2,\n    \"estado\": \"FINALIZADA\",\n    \"diagnostico\": \"Se reemplazaron pastillas delanteras y se purgó el sistema de frenos.\",\n    \"costo_total\": 110000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST orden 6",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"folio\": \"OT-006\",\n    \"vehiculo\": 3,\n    \"categoria\": 1,\n    \"estado\": \"FINALIZADA\",\n    \"diagnostico\": \"Mantención de los 40.000 km completada sin observaciones mecánicas.\",\n    \"costo_total\": 150000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 Bad Request cliente RUT invalido",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"rut\": \"1234-INVALIDO\",\n    \"nombre\": \"Prueba RUT Malo\",\n    \"correo\": \"rut.malo@example.com\",\n    \"telefono\": \"+56900000000\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/clientes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "clientes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 Bad Request cliente correo duplicado",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"rut\": \"19876543-2\",\n    \"nombre\": \"Duplicado\",\n    \"correo\": \"carlos.munoz@example.com\",\n    \"telefono\": \"+56900000001\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/clientes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "clientes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 Bad Request vehiculo anio fuera de rango",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"patente\": \"QRST90\",\n    \"marca\": \"Ford\",\n    \"modelo\": \"Model T\",\n    \"anio\": 1950,\n    \"propietario\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/vehiculos/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "vehiculos",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 Bad Request vehiculo Patente con menos de 6 caracteres alfanuméricos",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"patente\": \"AB12\",\n    \"marca\": \"Kia\",\n    \"modelo\": \"Rio\",\n    \"anio\": 2022,\n    \"propietario\": 1\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/vehiculos/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "vehiculos",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 Bad Request orden Costo menor o igual a 0",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"folio\": \"OT-ERR-01\",\n    \"vehiculo\": 1,\n    \"categoria\": 1,\n    \"estado\": \"INGRESADA\",\n    \"diagnostico\": \"Prueba de costo cero o negativo en orden.\",\n    \"costo_total\": 0\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 Bad Request orden Categoria inactiva",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"folio\": \"OT-ERR-02\",\n    \"vehiculo\": 1,\n    \"categoria\": 3,\n    \"estado\": \"INGRESADA\",\n    \"diagnostico\": \"Intentando asignar una categoría inactiva.\",\n    \"costo_total\": 50000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "400 Bad Request orden Estado FINALIZADA con diagnóstico menor a 15 caracteres",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"folio\": \"OT-ERR-03\",\n    \"vehiculo\": 1,\n    \"categoria\": 1,\n    \"estado\": \"FINALIZADA\",\n    \"diagnostico\": \"Listo\",\n    \"costo_total\": 50000\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "404 Not Found cliente ID inexistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/clientes/99999/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "clientes",
+            "99999",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "404 Not Found categoria ID Inexistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/99999/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            "99999",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "404 Not Found vehiculo ID inexistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/vehiculos/99999/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "vehiculos",
+            "99999",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "404 Not Found orden ID inexistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/99999/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            "99999",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET clientes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/clientes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "clientes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET categorias",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET categorias True",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/?activo=true",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            ""
+          ],
+          "query": [
+            {
+              "key": "activo",
+              "value": "true"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET categorias False",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/?activo=false",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            ""
+          ],
+          "query": [
+            {
+              "key": "activo",
+              "value": "false"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET vehiculos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/vehiculos/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "vehiculos",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET ordenes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET cliente ID existente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/clientes/1/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "clientes",
+            "1",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET categoria ID existente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/1/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            "1",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET vehiculo ID existente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/vehiculos/1/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "vehiculos",
+            "1",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET orden ID existente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/ordenes/1/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "ordenes",
+            "1",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT de prueba",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nombre\": \"Servicio Temporal Actualizado\",\n    \"descripcion\": \"Reemplazo completo mediante PUT.\",\n    \"activo\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/4/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            "4",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PATCH de prueba",
+      "request": {
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"activo\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/5/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            "5",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE de prueba",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8000/api/categorias/5/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "categorias",
+            "5",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
